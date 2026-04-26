@@ -1,0 +1,5 @@
+path: D:/fisher/全国高校智能机器人/dataset_20250525_060021_yolo/dataset
+train: images 
+val: images
+nc: 14
+names: ['笔','大零食','小零食','耳机','订书机','固体胶','书','螺丝刀','橡皮','夹子','药品','剪刀','数据线','纸']

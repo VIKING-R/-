@@ -1,0 +1,7 @@
+path: D:/yolo/dataset2  
+train: train/images 
+val: val/images      
+
+nc: 4
+
+names: ['pencil','Eraser','sharpener', 'scale']
